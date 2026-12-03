@@ -86,10 +86,10 @@ My approach combines clear architecture, deliberate technical decisions, and an 
 <table>
 <tr>
 <td width="50%" align="center">
-<img src="https://streak-stats.demolab.com/?user=Manish9322&theme=dark&hide_border=false&date_format=j%2Fn%5B%2FY%5D" alt="GitHub Streak Stats" />
+<img src="https://streak-stats.demolab.com/?user=Manish9322&hide_border=false&background=101214&stroke=343A40&ring=FFFFFF&fire=FFFFFF&currStreakNum=F1F3F5&sideNums=FFFFFF&currStreakLabel=FFFFFF&sideLabels=FFFFFF&dates=737B84&border=343A40" alt="GitHub Streak Stats" />
 </td>
 <td width="50%" align="center">
-<img src="https://github-stats-extended.vercel.app/api?username=Manish9322&theme=dark&show_icons=true&count_private=true" alt="GitHub Stats" />
+<img src="https://github-stats-extended.vercel.app/api?username=Manish9322&theme=dark&show_icons=true&count_private=true&bg_color=101214&title_color=FFFFFF&text_color=FFFFFF&icon_color=FFFFFF&border_color=343A40" alt="GitHub Stats" />
 </td>
 </tr>
 </table>
@@ -99,10 +99,10 @@ My approach combines clear architecture, deliberate technical decisions, and an 
 <table>
 <tr>
 <td width="50%" align="center">
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Manish9322&theme=dark" alt="Profile Summary" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Manish9322&theme=github_dark&bg_color=101214&title_color=FFFFFF&text_color=FFFFFF&icon_color=FFFFFF&border_color=343A40&chart_color=FFFFFF" alt="Profile Summary" />
 </td>
 <td width="50%" align="center">
-<img src="https://github-stats-extended.vercel.app/api/pin/?username=Manish9322&theme=dark&repo=Monorepo" alt="Pinned Repository" />
+<img src="https://github-stats-extended.vercel.app/api/pin/?username=Manish9322&theme=dark&repo=Monorepo&bg_color=101214&title_color=FFFFFF&text_color=FFFFFF&icon_color=FFFFFF&border_color=343A40" alt="Pinned Repository" />
 </td>
 </tr>
 </table>
