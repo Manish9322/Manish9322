@@ -1,4 +1,4 @@
-# Manish Sonawane
+# Manish Sonawane | Full Stack Developer
 
 I'm a full stack developer focused on building practical, maintainable applications. I work across the stack, from designing user interfaces to implementing APIs, structuring databases, and deploying production-ready software.
 
